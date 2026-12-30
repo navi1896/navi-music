@@ -1,8 +1,8 @@
 {
   "appName": "StreamBeat",
-  "versionName": "0.5.3",
-  "versionCode": 13,
-  "releaseDate": "2026-11-16",
-  "notes": "Confirmación antes de borrar, restauración automática en Biblioteca y soporte correcto de enlaces youtu.be con parámetro ?list=.",
+  "versionName": "0.6.0",
+  "versionCode": 14,
+  "releaseDate": "2026-12-30",
+  "notes": "Dos ventanas separadas (Música y Multimedia/Videos), selector manual de calidad de video (360p a 1080p/Máxima), reproducción de video en pantalla completa horizontal y opción para mover archivos entre secciones.",
   "apkUrl": "https://github.com/navi1896/navi-music/releases/latest/download/NaviMusic.apk"
 }
